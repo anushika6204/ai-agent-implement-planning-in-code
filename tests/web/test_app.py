@@ -11,7 +11,7 @@ def client():
 def test_home_contains_all_five_navigation_tabs(client):
     response = client.get("/")
     assert response.status_code == 200
-    for tab in (b"Overview", b"Planner", b"Scenarios", b"Evidence &amp; Traces", b"Reports"):
+    for tab in (b"Overview", b"Planner", b"Scenarios", b"Evidence & Traces", b"Reports"):
         assert tab in response.data
 
 def test_health_endpoint(client):
