@@ -1,0 +1,1 @@
+{"goal":"invalid fixture","correlation_id":"defect-001","revision":1,"steps":[{"step_id":"ready","owner":"release","depends_on":["testz"],"input_contract":{"source":"tests"},"output_contract":{"artifact":"readiness"},"validation":"must not run"}]}

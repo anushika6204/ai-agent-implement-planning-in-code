@@ -1,0 +1,120 @@
+{
+  "correlation_id": "plan-45773384aa03",
+  "plan_status": "proposed",
+  "run_status": "completed",
+  "steps": {
+    "docs": {
+      "status": "completed",
+      "attempts": 1,
+      "evidence_ids": [
+        "ev-5bab752f138f"
+      ],
+      "error_code": null
+    },
+    "tests": {
+      "status": "completed",
+      "attempts": 1,
+      "evidence_ids": [
+        "ev-d37f72697658"
+      ],
+      "error_code": null
+    },
+    "ready": {
+      "status": "completed",
+      "attempts": 1,
+      "evidence_ids": [
+        "ev-68df3a1accee"
+      ],
+      "error_code": null
+    }
+  },
+  "events": [
+    {
+      "event": "step_transition",
+      "step_id": "docs",
+      "from": "pending",
+      "to": "running",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "docs",
+      "from": "running",
+      "to": "completed",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "tests",
+      "from": "pending",
+      "to": "running",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "tests",
+      "from": "running",
+      "to": "completed",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "ready",
+      "from": "pending",
+      "to": "running",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "ready",
+      "from": "running",
+      "to": "completed",
+      "error_code": null
+    },
+    {
+      "event": "run_terminal",
+      "status": "completed",
+      "correlation_id": "plan-45773384aa03"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev-5bab752f138f",
+      "correlation_id": "plan-45773384aa03",
+      "step_id": "docs",
+      "source": "deterministic-test-adapter",
+      "result": "docs: validated synthetic documentation",
+      "verified": true,
+      "independent": true,
+      "observed_at": "2026-12-26T11:45:28.492221+00:00",
+      "redacted": true
+    },
+    {
+      "evidence_id": "ev-d37f72697658",
+      "correlation_id": "plan-45773384aa03",
+      "step_id": "tests",
+      "source": "deterministic-test-adapter",
+      "result": "tests: validated synthetic test_result",
+      "verified": true,
+      "independent": true,
+      "observed_at": "2026-12-26T11:45:28.492245+00:00",
+      "redacted": true
+    },
+    {
+      "evidence_id": "ev-68df3a1accee",
+      "correlation_id": "plan-45773384aa03",
+      "step_id": "ready",
+      "source": "deterministic-test-adapter",
+      "result": "ready: validated synthetic readiness_decision",
+      "verified": true,
+      "independent": true,
+      "observed_at": "2026-12-26T11:45:28.492261+00:00",
+      "redacted": true
+    }
+  ],
+  "metrics": {
+    "tool_calls": 3,
+    "cost_units": 3.0,
+    "output_chars": 122
+  }
+}

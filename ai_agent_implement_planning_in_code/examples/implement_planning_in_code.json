@@ -1,0 +1,10 @@
+{
+  "goal": "Prepare a release with documentation, tests, and readiness gated on passing tests",
+  "correlation_id": "example-release-001",
+  "revision": 1,
+  "steps": [
+    {"step_id":"docs","owner":"writer","depends_on":[],"input_contract":{"source":"release_notes"},"output_contract":{"artifact":"documentation"},"budget":{"max_attempts":1,"max_tool_calls":3,"max_output_chars":2000,"max_cost_units":1.0,"timeout_seconds":2.0},"validation":"documentation artifact exists"},
+    {"step_id":"tests","owner":"tester","depends_on":[],"input_contract":{"source":"test_suite"},"output_contract":{"artifact":"test_result"},"budget":{"max_attempts":1,"max_tool_calls":3,"max_output_chars":2000,"max_cost_units":1.0,"timeout_seconds":2.0},"validation":"test result independently verified"},
+    {"step_id":"ready","owner":"release","depends_on":["tests"],"input_contract":{"source":"verified_test_evidence"},"output_contract":{"artifact":"readiness_decision"},"budget":{"max_attempts":1,"max_tool_calls":3,"max_output_chars":2000,"max_cost_units":1.0,"timeout_seconds":2.0},"validation":"tests have verified passing evidence","protected":true}
+  ]
+}

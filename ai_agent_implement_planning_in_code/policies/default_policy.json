@@ -1,0 +1,1 @@
+{"allowed_roles":["planner","operator"],"allowed_scopes":["plan:execute","release:readiness"],"max_steps":5,"max_revisions":2,"max_tool_calls":6,"max_output_chars":6000,"max_cost_units":3.0,"max_turns":1,"max_retries":1}

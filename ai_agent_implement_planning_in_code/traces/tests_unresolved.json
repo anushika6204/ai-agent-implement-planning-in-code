@@ -1,0 +1,87 @@
+{
+  "correlation_id": "plan-112b33e55e12",
+  "plan_status": "proposed",
+  "run_status": "unresolved",
+  "steps": {
+    "docs": {
+      "status": "completed",
+      "attempts": 1,
+      "evidence_ids": [
+        "ev-2ca3dbee79f7"
+      ],
+      "error_code": null
+    },
+    "tests": {
+      "status": "unresolved",
+      "attempts": 1,
+      "evidence_ids": [],
+      "error_code": "insufficient_result"
+    },
+    "ready": {
+      "status": "blocked",
+      "attempts": 0,
+      "evidence_ids": [],
+      "error_code": "dependency_not_verified"
+    }
+  },
+  "events": [
+    {
+      "event": "step_transition",
+      "step_id": "docs",
+      "from": "pending",
+      "to": "running",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "docs",
+      "from": "running",
+      "to": "completed",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "tests",
+      "from": "pending",
+      "to": "running",
+      "error_code": null
+    },
+    {
+      "event": "step_transition",
+      "step_id": "tests",
+      "from": "running",
+      "to": "unresolved",
+      "error_code": "insufficient_result"
+    },
+    {
+      "event": "step_transition",
+      "step_id": "ready",
+      "from": "pending",
+      "to": "blocked",
+      "error_code": "dependency_not_verified"
+    },
+    {
+      "event": "run_terminal",
+      "status": "unresolved",
+      "correlation_id": "plan-112b33e55e12"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev-2ca3dbee79f7",
+      "correlation_id": "plan-112b33e55e12",
+      "step_id": "docs",
+      "source": "deterministic-test-adapter",
+      "result": "docs: validated synthetic documentation",
+      "verified": true,
+      "independent": true,
+      "observed_at": "2026-12-26T11:45:31.334031+00:00",
+      "redacted": true
+    }
+  ],
+  "metrics": {
+    "tool_calls": 2,
+    "cost_units": 2.0,
+    "output_chars": 49
+  }
+}
